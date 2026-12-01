@@ -11,5 +11,5 @@ infra      Docker · Traefik · Git · CI/CD
 <b>$ contacto</b>
 <a href="https://lautaropereira.com">lautaropereira.com</a>
 <a href="mailto:lautaropereirag@gmail.com">lautaropereirag@gmail.com</a>
-<a href="https://www.linkedin.com/in/lautaro-pereira-garobi-394810229/">linkedin.com/in/lautaro-pereira-garobi</a>
+<a href="https://www.linkedin.com/in/lautaro-pereira-garobi/">linkedin.com/in/lautaro-pereira-garobi</a>
 </pre>
